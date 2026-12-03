@@ -85,3 +85,26 @@ footer { border-top: 1px solid var(--rule); margin: 0 6.5vw; padding: 19px 0 25p
   .conversation, .making, .closing-portrait, .ending { margin-bottom: 18vw; }
   footer { margin: 0 5vw; font-size: 8px; }
 }
+
+.story-copy {
+  width: min(62ch, 70%);
+  margin: clamp(58px, 8vw, 132px) auto;
+  font: 400 clamp(18px, 1.35vw, 22px)/1.72 var(--serif);
+  color: #292823;
+}
+.story-copy p { margin: 0 0 1.3em; }
+.story-copy p:last-child { margin-bottom: 0; }
+.story-copy .pull-quote {
+  color: #6c392d;
+  font-size: 1.12em;
+  line-height: 1.55;
+}
+@media (max-width: 700px) {
+  .story-copy {
+    width: 92%;
+    margin: 15vw auto;
+    font-size: 18px;
+    line-height: 1.68;
+  }
+  .story-copy .pull-quote { font-size: 1.08em; }
+}
