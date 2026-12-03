@@ -44,9 +44,13 @@ figure { margin: 0; }
 .animal-sequence { position: relative; margin-bottom: 12vw; }
 .animal-sequence .paired { margin: 0 0 5vw; }
 .animal-sequence .second-pair { margin-bottom: 0; }
-.animal-detail { width: min(31%, 330px); margin: 3.5vw auto 0; }
-.room-spread { display: grid; grid-template-columns: 1fr 1fr .42fr; gap: 2vw; align-items: start; margin: 0 0 12vw; }
-.room-spread .small-nearby { margin-top: 8vw; }
+.animal-first-pair { align-items: center; }
+.animal-first-pair .photo:nth-child(1) img { width: 90%; margin-inline: auto; }
+.animal-first-pair .photo:nth-child(2) img { width: min(78%, 420px); aspect-ratio: auto; object-fit: initial; background: transparent; margin-inline: auto; }
+.room-spread { display: grid; gap: 4vw; margin: 0 0 12vw; }
+.room-spread .room-pair { width: min(88%, 1200px); margin: 0 auto; }
+.keepsake-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2vw; align-items: start; }
+.photo-placeholder { aspect-ratio: 3 / 2; border: 1px dashed var(--rule); background: rgba(255,255,255,.16); }
 .stacked-spread { width: min(77%, 980px); margin: 0 auto 12vw; display: grid; gap: 5vw; }
 .stacked-spread .photo:first-child { width: 100%; }
 .stacked-spread .photo:last-child { width: 88%; margin-left: auto; }
@@ -77,9 +81,10 @@ footer { border-top: 1px solid var(--rule); margin: 0 6.5vw; padding: 19px 0 25p
   .scrolly-caption { left: calc(5vw + 34px); }
   .animal-sequence { margin-bottom: 18vw; }
   .animal-sequence .paired { margin: 0 0 8vw; }
-  .animal-detail { width: 48%; margin-top: 8vw; }
-  .room-spread { grid-template-columns: 1fr 1fr; gap: 4vw; margin-bottom: 18vw; }
-  .room-spread .small-nearby { width: 70%; grid-column: 2; margin-top: 0; justify-self: end; }
+  .animal-first-pair .photo:nth-child(2) img { width: 82%; }
+  .room-spread { gap: 8vw; margin-bottom: 18vw; }
+  .room-spread .room-pair { width: 100%; }
+  .keepsake-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5vw 3vw; }
   .stacked-spread { width: 100%; gap: 9vw; margin-bottom: 18vw; }
   .stacked-spread .photo:last-child { width: 92%; }
   .conversation, .making, .closing-portrait, .ending { margin-bottom: 18vw; }
