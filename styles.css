@@ -39,15 +39,15 @@ figure { margin: 0; }
 .scrolly { height: 160svh; margin: 0 -6.5vw 8vw; position: relative; }
 .scrolly-frame { height: 100svh; position: sticky; top: 0; overflow: hidden; background: #d8d1c5; }
 .scrolly-frame img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.scrolly-number { position: absolute; bottom: 28px; left: 6.5vw; color: white; font-size: 10px; letter-spacing: .14em; text-shadow: 0 1px 10px #222; }
-.scrolly-caption { position: absolute; bottom: 28px; left: calc(6.5vw + 34px); color: white; font-size: 10px; text-shadow: 0 1px 10px #222; }
+.photo-overlay-caption { position: absolute; left: 6.5vw; bottom: 24px; max-width: min(58ch, 82vw); padding: 9px 12px; color: #fff; background: rgba(24, 22, 19, .58); font: 400 12px/1.45 var(--serif); }
+.photo figcaption.photo-note { display: block; max-width: 48ch; padding-top: 7px !important; color: var(--ink) !important; font: 400 12px/1.45 var(--serif) !important; letter-spacing: 0 !important; }
 .animal-sequence { position: relative; margin-bottom: 5vw; }
 .animal-sequence .paired { margin: 0 0 5vw; }
 .animal-sequence .second-pair { margin-bottom: 0; }
 .animal-first-pair { align-items: center; }
 .animal-first-pair .photo:nth-child(1) img { width: 90%; margin-inline: auto; }
 .animal-first-pair .photo:nth-child(2) img { width: min(78%, 420px); aspect-ratio: auto; object-fit: initial; background: transparent; margin-inline: auto; }
-.room-spread { margin-bottom: 7vw; }
+.room-spread { margin-bottom: 2vw; }
 .stacked-spread { width: min(77%, 980px); margin: 0 auto 12vw; display: grid; gap: 5vw; }
 .stacked-spread .photo:first-child { width: 100%; }
 .stacked-spread .photo:last-child { width: 88%; margin-left: auto; }
@@ -74,12 +74,11 @@ footer { border-top: 1px solid var(--rule); margin: 0 6.5vw; padding: 19px 0 25p
   .full-image img { max-height: none; }
   .scrolly { height: 150svh; margin: 0 -5vw 10vw; }
   .scrolly-frame { height: 88svh; }
-  .scrolly-number { left: 5vw; }
-  .scrolly-caption { left: calc(5vw + 34px); }
+  .photo-overlay-caption { left: 5vw; bottom: 18px; max-width: 88vw; font-size: 12px; }
   .animal-sequence { margin-bottom: 8vw; }
   .animal-sequence .paired { margin: 0 0 6vw; }
   .animal-first-pair .photo:nth-child(2) img { width: 82%; }
-  .room-spread { margin-bottom: 8vw; }
+  .room-spread { margin-bottom: 4vw; }
   .stacked-spread { width: 100%; gap: 6vw; margin-bottom: 10vw; }
   .stacked-spread .photo:last-child { width: 92%; }
   .conversation, .making, .closing-portrait, .ending { margin-bottom: 10vw; }
@@ -95,9 +94,9 @@ footer { border-top: 1px solid var(--rule); margin: 0 6.5vw; padding: 19px 0 25p
 .story-copy p { margin: 0 0 1.1em; }
 .story-copy p:last-child { margin-bottom: 0; }
 .story-copy .pull-quote {
-  color: #6c392d;
-  font-size: 1.12em;
-  line-height: 1.55;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
 }
 @media (max-width: 700px) {
   .story-copy {
@@ -106,7 +105,7 @@ footer { border-top: 1px solid var(--rule); margin: 0 6.5vw; padding: 19px 0 25p
     font-size: 18px;
     line-height: 1.68;
   }
-  .story-copy .pull-quote { font-size: 1.08em; }
+  .story-copy .pull-quote { color: inherit; font-size: inherit; line-height: inherit; }
 }
 
 .letter-sequence { width: min(77%, 980px); margin: 0 auto 7vw; display: flex; flex-direction: column; gap: 1.5vw; }
@@ -117,3 +116,5 @@ footer { border-top: 1px solid var(--rule); margin: 0 6.5vw; padding: 19px 0 25p
   .letter-copy, .letter-fire { width: 92%; margin: 1vw auto; }
   .letter-photo { width: 92%; }
 }
+
+.letter-fire p { text-align: center; }
