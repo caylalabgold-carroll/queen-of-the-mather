@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e9">
+  <meta name="description" content="A photographic essay about Sanna Longden.">
+  <title>Sanna Longden — A life in photographs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="#top" aria-label="Sanna Longden, home">SL<span>.</span></a>
+    <a class="index-link" href="#essay">THE PHOTO ESSAY <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <main id="top">
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">A photographic essay</p>
+      <h1 id="title">Sanna<br><em>Longden</em></h1>
+      <p class="intro-note">A life, in photographs.</p>
+      <a class="scroll-cue" href="#essay" aria-label="Scroll to the photographs">↓</a>
+    </section>
+
+    <section class="essay" id="essay" aria-label="Photographs of Sanna Longden">
+      <div class="essay-heading">
+        <span>AN OPEN SEQUENCE</span>
+        <span>01 — 35</span>
+      </div>
+      <div class="photo-grid" id="photo-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>SANNA LONGDEN</span>
+    <span>A PHOTO ESSAY</span>
+  </footer>
+  <script>
+    // Filenames preserve the first-pass sequence from the SANNA folder.
+    const photos = [
+      "CLC.-01.jpg", "CLC.-02.jpg", "CLC.-05.jpg", "CLC.-09.jpg", "CLC.-11.jpg",
+      "CLC.-12.jpg", "CLC.-15.jpg", "CLC.-16.jpg", "CLC.-17.jpg", "CLC.-18.jpg",
+      "CLC.-19.jpg", "CLC.-20.jpg", "CLC.-22.jpg", "CLC.-23.jpg", "CLC.-26.jpg",
+      "CLC.-27.jpg", "CLC.-28.jpg", "CLC.-30.jpg", "CLC.-34.jpg", "CLC.-36.jpg",
+      "CLC.-38.jpg", "CLC.-39.jpg", "CLC.-41.jpg", "CLC.-47.jpg", "CLC.-48.jpg",
+      "CLC.-49.jpg", "CLC.-50.jpg", "CLC.-52.jpg", "CLC.-53.jpg", "CLC.-56.jpg",
+      "CLC.-58.jpg", "CLC.-61.jpg", "CLC.-64.jpg", "CLC.-65.jpg", "CLC.-68.jpg"
+    ];
+    const grid = document.querySelector("#photo-grid");
+    photos.forEach((file, index) => {
+      const figure = document.createElement("figure");
+      figure.className = `photo-card photo-card-${(index % 8) + 1}`;
+      const image = document.createElement("img");
+      image.src = `images/${file}`;
+      image.alt = `Photograph ${String(index + 1).padStart(2, "0")} from the Sanna Longden photo essay`;
+      image.loading = index < 2 ? "eager" : "lazy";
+      image.decoding = "async";
+      const caption = document.createElement("figcaption");
+      caption.innerHTML = `<span class="photo-number">${String(index + 1).padStart(2, "0")}</span><span class="caption-placeholder">Caption to come</span>`;
+      figure.append(image, caption);
+      grid.append(figure);
+    });
+  </script>
+</body>
+</html>
