@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3f0e9">
+  <meta name="theme-color" content="#f1eee7">
   <meta name="description" content="A photographic essay about Sanna Longden.">
   <title>Sanna Longden — A life in photographs</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,57 +12,77 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="masthead">
-    <a class="wordmark" href="#top" aria-label="Sanna Longden, home">SL<span>.</span></a>
-    <a class="index-link" href="#essay">THE PHOTO ESSAY <span aria-hidden="true">↓</span></a>
-  </header>
-
-  <main id="top">
-    <section class="intro" aria-labelledby="title">
-      <p class="eyebrow">A photographic essay</p>
-      <h1 id="title">Sanna<br><em>Longden</em></h1>
-      <p class="intro-note">A life, in photographs.</p>
-      <a class="scroll-cue" href="#essay" aria-label="Scroll to the photographs">↓</a>
+  <main>
+    <section class="cover" aria-label="Sanna Longden photo essay cover">
+      <img class="cover-image" src="images/CLC.-38.jpg" alt="Sanna relaxing at home">
+      <div class="cover-shade"></div>
+      <div class="cover-title"><p>A PHOTOGRAPHIC ESSAY</p><h1>Sanna Longden</h1></div>
+      <a class="cover-cue" href="#essay" aria-label="Scroll to the photographs">SCROLL <span>↓</span></a>
     </section>
 
-    <section class="essay" id="essay" aria-label="Photographs of Sanna Longden">
-      <div class="essay-heading">
-        <span>AN OPEN SEQUENCE</span>
-        <span>01 — 35</span>
-      </div>
-      <div class="photo-grid" id="photo-grid"></div>
-    </section>
+    <div class="essay" id="essay">
+      <section class="paired opening" aria-label="Opening photographs">
+        <figure class="photo"><img src="images/CLC.-01.jpg" alt="Sanna at the table"><figcaption><span>01</span><span>Caption to come</span></figcaption></figure>
+        <figure class="photo"><img src="images/CLC.-02.jpg" alt="A man at the table"><figcaption><span>02</span><span>Caption to come</span></figcaption></figure>
+      </section>
+
+      <figure class="full-screen photo" aria-label="Photograph 25">
+        <img src="images/CLC.-48.jpg" alt="Sanna and a companion in a hallway" loading="lazy">
+        <figcaption><span>25</span><span>Caption to come</span></figcaption>
+      </figure>
+
+      <section class="scrolly" aria-label="Photograph 4, a view into Sanna's home">
+        <div class="scrolly-frame"><img src="images/CLC.-09.jpg" alt="A doorway in Sanna's home" loading="lazy"><span class="scrolly-number">04</span><span class="scrolly-caption">Caption to come</span></div>
+      </section>
+
+      <section class="animal-sequence" aria-label="Photographs with the cats">
+        <div class="paired">
+          <figure class="photo"><img src="images/CLC.-11.jpg" alt="A cat standing on a rug" loading="lazy"><figcaption><span>05</span><span>Caption to come</span></figcaption></figure>
+          <figure class="photo"><img src="images/CLC.-15.jpg" alt="Sanna with a cat" loading="lazy"><figcaption><span>07</span><span>Caption to come</span></figcaption></figure>
+        </div>
+        <div class="paired second-pair">
+          <figure class="photo"><img src="images/CLC.-12.jpg" alt="A close view of a cat" loading="lazy"><figcaption><span>06</span><span>Caption to come</span></figcaption></figure>
+          <figure class="photo"><img src="images/CLC.-16.jpg" alt="A cat beside a handmade cardboard house" loading="lazy"><figcaption><span>08</span><span>Caption to come</span></figcaption></figure>
+        </div>
+        <figure class="animal-detail photo"><img src="images/CLC.-68.jpg" alt="A small keepsake in Sanna's hands" loading="lazy"><figcaption><span>35</span><span>Caption to come</span></figcaption></figure>
+      </section>
+
+      <section class="room-spread" aria-label="Photographs 9, 14, and 22">
+        <figure class="photo"><img src="images/CLC.-17.jpg" alt="Sanna in her living room" loading="lazy"><figcaption><span>09</span><span>Caption to come</span></figcaption></figure>
+        <figure class="photo"><img src="images/CLC.-23.jpg" alt="Sanna in the kitchen" loading="lazy"><figcaption><span>14</span><span>Caption to come</span></figcaption></figure>
+        <figure class="photo small-nearby"><img src="images/CLC.-39.jpg" alt="A collection of notes and photographs" loading="lazy"><figcaption><span>22</span><span>Caption to come</span></figcaption></figure>
+      </section>
+
+      <section class="stacked-spread" aria-label="Photographs 11 and 13">
+        <figure class="photo"><img src="images/CLC.-19.jpg" alt="Sanna sharing a story" loading="lazy"><figcaption><span>11</span><span>Caption to come</span></figcaption></figure>
+        <figure class="photo"><img src="images/CLC.-22.jpg" alt="A keepsake postcard" loading="lazy"><figcaption><span>13</span><span>Caption to come</span></figcaption></figure>
+      </section>
+
+      <section class="paired conversation" aria-label="Photographs 10 and 17">
+        <figure class="photo"><img src="images/CLC.-18.jpg" alt="Sanna and a companion talking" loading="lazy"><figcaption><span>10</span><span>Caption to come</span></figcaption></figure>
+        <figure class="photo"><img src="images/CLC.-28.jpg" alt="Sanna showing a book, with a companion nearby" loading="lazy"><figcaption><span>17</span><span>Caption to come</span></figcaption></figure>
+      </section>
+
+      <section class="paired equal-pair art-pair" aria-label="Photographs 20 and 19">
+        <figure class="photo"><img src="images/CLC.-36.jpg" alt="Sanna holding up an illustrated book" loading="lazy"><figcaption><span>20</span><span>Caption to come</span></figcaption></figure>
+        <figure class="photo"><img src="images/CLC.-34.jpg" alt="A companion holding an artwork" loading="lazy"><figcaption><span>19</span><span>Caption to come</span></figcaption></figure>
+      </section>
+
+      <figure class="full-image photo after-art"><img src="images/CLC.-47.jpg" alt="Sanna and her companion together" loading="lazy"><figcaption><span>24</span><span>Caption to come</span></figcaption></figure>
+
+      <section class="paired equal-pair making" aria-label="Photographs 27 and 28">
+        <figure class="photo"><img src="images/CLC.-50.jpg" alt="A group making crafts together" loading="lazy"><figcaption><span>27</span><span>Caption to come</span></figcaption></figure>
+        <figure class="photo"><img src="images/CLC.-52.jpg" alt="Sanna looking at a handmade gift" loading="lazy"><figcaption><span>28</span><span>Caption to come</span></figcaption></figure>
+      </section>
+
+      <figure class="full-image photo closing-portrait"><img src="images/CLC.-56.jpg" alt="Sanna smiling with a handmade gift" loading="lazy"><figcaption><span>30</span><span>Caption to come</span></figcaption></figure>
+
+      <section class="paired equal-pair ending" aria-label="Photographs 31 and 32">
+        <figure class="photo"><img src="images/CLC.-58.jpg" alt="Sanna talking with a friend" loading="lazy"><figcaption><span>31</span><span>Caption to come</span></figcaption></figure>
+        <figure class="photo"><img src="images/CLC.-61.jpg" alt="Sanna beside a Christmas tree" loading="lazy"><figcaption><span>32</span><span>Caption to come</span></figcaption></figure>
+      </section>
+    </div>
   </main>
-
-  <footer class="footer">
-    <span>SANNA LONGDEN</span>
-    <span>A PHOTO ESSAY</span>
-  </footer>
-  <script>
-    // Filenames preserve the first-pass sequence from the SANNA folder.
-    const photos = [
-      "CLC.-01.jpg", "CLC.-02.jpg", "CLC.-05.jpg", "CLC.-09.jpg", "CLC.-11.jpg",
-      "CLC.-12.jpg", "CLC.-15.jpg", "CLC.-16.jpg", "CLC.-17.jpg", "CLC.-18.jpg",
-      "CLC.-19.jpg", "CLC.-20.jpg", "CLC.-22.jpg", "CLC.-23.jpg", "CLC.-26.jpg",
-      "CLC.-27.jpg", "CLC.-28.jpg", "CLC.-30.jpg", "CLC.-34.jpg", "CLC.-36.jpg",
-      "CLC.-38.jpg", "CLC.-39.jpg", "CLC.-41.jpg", "CLC.-47.jpg", "CLC.-48.jpg",
-      "CLC.-49.jpg", "CLC.-50.jpg", "CLC.-52.jpg", "CLC.-53.jpg", "CLC.-56.jpg",
-      "CLC.-58.jpg", "CLC.-61.jpg", "CLC.-64.jpg", "CLC.-65.jpg", "CLC.-68.jpg"
-    ];
-    const grid = document.querySelector("#photo-grid");
-    photos.forEach((file, index) => {
-      const figure = document.createElement("figure");
-      figure.className = `photo-card photo-card-${(index % 8) + 1}`;
-      const image = document.createElement("img");
-      image.src = `images/${file}`;
-      image.alt = `Photograph ${String(index + 1).padStart(2, "0")} from the Sanna Longden photo essay`;
-      image.loading = index < 2 ? "eager" : "lazy";
-      image.decoding = "async";
-      const caption = document.createElement("figcaption");
-      caption.innerHTML = `<span class="photo-number">${String(index + 1).padStart(2, "0")}</span><span class="caption-placeholder">Caption to come</span>`;
-      figure.append(image, caption);
-      grid.append(figure);
-    });
-  </script>
+  <footer><span>SANNA LONGDEN</span><span>A PHOTO ESSAY</span></footer>
 </body>
 </html>
